@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg:#0a0e1a;--bg2:#0f1628;--bg3:#151d35;--card:#111827;--card2:#1a2340;
+  --border:#1e2d50;--border2:#263660;--text:#e8edf8;--text2:#8fa3c8;--text3:#4d6494;
+  --green:#22c55e;--green-bg:#052e16;--green-b:#14532d;
+  --yellow:#f59e0b;--yellow-bg:#1c1100;--yellow-b:#451a03;
+  --red:#ef4444;--red-bg:#1c0505;--red-b:#450a0a;
+  --blue:#3b82f6;--blue-bg:#0c1629;--blue-b:#1e3a8a;
+  --accent:#4f8ef7;
+}
+body { background:var(--bg); color:var(--text); font-family:'Syne',sans-serif; min-height:100vh; font-size:14px; }
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;600;700&display=swap');
+.mono { font-family:'JetBrains Mono',monospace; }
+::-webkit-scrollbar { width:4px; height:4px; }
+::-webkit-scrollbar-track { background:var(--bg2); }
+::-webkit-scrollbar-thumb { background:var(--border2); border-radius:2px; }
+input,select,textarea { background:var(--bg2); border:1px solid var(--border); border-radius:8px; color:var(--text); font-family:'Syne',sans-serif; font-size:13px; padding:8px 11px; width:100%; outline:none; transition:border .15s; }
+input:focus,select:focus,textarea:focus { border-color:var(--accent); }
+select option { background:var(--bg2); }
+textarea { resize:vertical; min-height:70px; line-height:1.5; }
+label { display:block; font-size:11px; color:var(--text2); margin-bottom:5px; font-weight:500; }
